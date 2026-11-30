@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+*.pyo
+
+*.db-journal
+*.db-wal
+*.db-shm
+
+.venv/
+venv/
+env/
+
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+.idea/
+.vscode/
+
+.pytest_cache/
